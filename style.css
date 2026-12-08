@@ -1,10 +1,35 @@
 body {
-    background-color: #A2B6A5;
-    color: #361826;
+    background-color: #17183B;
+    color: #9381FF;
     text-align-last: center;
     font-size: 18px;
     font-family: "Story Script", sans-serif;
     font-weight: 400;
     font-style: normal;
+    
+    header {
+        background-color: #FFD8BE;
+    }
+    
+    centergroup {
+     margin-left:  auto;
+    margin-right: auto;
+    width: fit-content;
+    }
+    
+     .navbutton {
+        background-color:#FDF7FF;
+        width: 160px;
+        height: 37px;
+        padding: 4px;
+         
+        border-width: 2px;
+        border-style: solid;
+        border-color: #B8BBFF;
+        border-radius: 110px;
+         
+        margin: 4px;
+        display: inline-block;
+        }
 }
 
